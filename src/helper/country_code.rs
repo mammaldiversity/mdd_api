@@ -296,7 +296,9 @@ pub const NON_STANDARD_COUNTRY_CODES: [(&str, &str); 34] = [
 ];
 
 /// Distribution units with their own MDD codes.
-pub const KNOWN_REGION_NAMES: [(&str, &str); 30] = [
+pub const KNOWN_REGION_NAMES: [(&str, &str); 32] = [
+    ("SBA", "Akrotiri and Dhekelia"),
+    ("VA", "Vatican City"),
     ("ALS", "Alaska"),
     ("AND", "Andaman Islands"),
     ("AZO", "Azores"),

@@ -7,6 +7,15 @@ use mdd_api::{
 fn outlying_regions_round_trip_and_remain_distinct() {
     let codes = CountryRegionCode::new();
     let units = [
+        ("SBA", "Akrotiri and Dhekelia"),
+        ("AD", "Andorra"),
+        ("GI", "Gibraltar"),
+        ("GG", "Guernsey"),
+        ("IM", "Isle of Man"),
+        ("JE", "Jersey"),
+        ("MC", "Monaco"),
+        ("SM", "San Marino"),
+        ("VA", "Vatican City"),
         ("ACI", "Ashmore and Cartier Islands"),
         ("UM-81", "Baker Island"),
         ("IO", "Chagos Archipelago"),
@@ -32,6 +41,7 @@ fn outlying_regions_round_trip_and_remain_distinct() {
         assert_eq!(codes.get_code(name).unwrap(), code);
         assert_eq!(codes.get_region(code).unwrap(), name);
     }
+    assert_eq!(get_country_code("Holy See"), "VA");
     assert_eq!(get_country_code("British Indian Ocean Territory"), "IO");
     assert_eq!(
         get_country_code("United States Minor Outlying Islands"),
